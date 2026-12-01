@@ -18,6 +18,6 @@
 	<div id="detail">
 	This is an assignment submitted by Muneeb Ali Shahzad on December 01, 2026. Weekly coursework and practical exercises for the Web Development course.
 	</div>
-	<a href="info.php">View PHP Server / Student Information</a></p>
+	<p><a href="info.php">View PHP Server / Student Information</a></p>
 </body>
 </html>

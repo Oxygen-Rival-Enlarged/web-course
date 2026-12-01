@@ -1,12 +1,13 @@
 header {
 	font: Arial, sans-serif;
-	background-color: green;
-	color: black;
+	font-size: 1rem;
+	background-color: #0d0f29;
+	color: white;
 	display: flex;
 	justify-content: space-between;
 	align-items: center;
 }
-#detail #myinfo {
+#detail, #myinfo {
 	background: #fff;
 	color: #000;
 	border: none;
